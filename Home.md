@@ -30,8 +30,7 @@ In contrast, UDP is a protocol without connection; in other words, it does not c
 
 <img width="700" alt="image" src="https://github.com/TonyZzw/180DA-WarmUp/assets/69488243/b4cd929b-68da-4f26-b87d-0b2a3b5bfc5e">
 
- 
-_> Figure 1: Comparative table depicting the primary differences between TCP and UDP [3]_
+> Figure 1: Comparative table depicting the primary differences between TCP and UDP [3]_
 
 
 ***
