@@ -1,4 +1,6 @@
 # A Comprehensive Guide to Transport Protocol in Game Server Configuration
+Word Count: 1825
+
 <img width="1000" alt="image" src="https://github.com/TonyZzw/180DA-WarmUp/assets/69488243/27d079f2-61a2-4aac-9f6f-6e83b888d87e">
 
 
